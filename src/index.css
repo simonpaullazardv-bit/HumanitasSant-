@@ -1,0 +1,13 @@
+@import "./styles.css";
+
+/* Humanitas Visibilite Forte */
+:root {
+  --primary: 215 85% 24%;
+  --primary-foreground: 0 0% 100%;
+  --foreground: 222 47% 11%;
+  --muted-foreground: 215 28% 32%;
+}
+body {
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+}
