@@ -6,6 +6,7 @@ compatibility_flags = ["nodejs_compat"]
 [assets]
 directory = ".output/public"
 binding = "ASSETS"
+run_worker_first = true
 
 [vars]
 VITE_SUPABASE_URL = "https://urlyhjvlmqsetwrualbp.supabase.co"
