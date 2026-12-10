@@ -1,6 +1,11 @@
 name = "humanitassante"
+main = ".output/server/index.mjs"
 compatibility_date = "2026-12-09"
 compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = ".output/public"
+binding = "ASSETS"
 
 [vars]
 VITE_SUPABASE_URL = "https://urlyhjvlmqsetwrualbp.supabase.co"
