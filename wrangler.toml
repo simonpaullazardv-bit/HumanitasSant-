@@ -6,11 +6,13 @@ compatibility_flags = ["nodejs_compat"]
 [assets]
 directory = ".output/public"
 binding = "ASSETS"
-run_worker_first = true
 
 [vars]
 VITE_SUPABASE_URL = "https://urlyhjvlmqsetwrualbp.supabase.co"
 VITE_SUPABASE_ANON_KEY = "sb_publishable_36Y9zg7rT6ua4-7zVqjUmw_VF0tD4Gl"
+VITE_SUPABASE_PUBLISHABLE_KEY = "sb_publishable_36Y9zg7rT6ua4-7zVqjUmw_VF0tD4Gl"
+VITE_PUBLIC_SITE_URL = "https://humanitassante.simonpaullazardv.workers.dev"
+VITE_PUBLIC_URL = "https://humanitassante.simonpaullazardv.workers.dev"
 SUPABASE_URL = "https://urlyhjvlmqsetwrualbp.supabase.co"
 SUPABASE_PUBLISHABLE_KEY = "sb_publishable_36Y9zg7rT6ua4-7zVqjUmw_VF0tD4Gl"
 SUPABASE_JWKS_URL = "https://urlyhjvlmqsetwrualbp.supabase.co/auth/v1/.well-known/jwks.json"
