@@ -1,0 +1,13 @@
+﻿name = "humanitassante"
+compatibility_date = "2026-12-09"
+
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
+
+[vars]
+VITE_SUPABASE_URL = "https://supabase.co"
+VITE_SUPABASE_ANON_KEY = "sb_publishable_36Y9zg7rT6ua4-7zVqjUmw_VF0tD4Gl"
+SUPABASE_URL = "https://supabase.co"
+SUPABASE_PUBLISHABLE_KEY = "sb_publishable_36Y9zg7rT6ua4-7zVqjUmw_VF0tD4Gl"
+SUPABASE_JWKS_URL = "https://supabase.co"
